@@ -1,4 +1,3 @@
-
 class Student
 {
     static String universityName;

@@ -1,4 +1,3 @@
-
 abstract class Student
 {
     private String name;
